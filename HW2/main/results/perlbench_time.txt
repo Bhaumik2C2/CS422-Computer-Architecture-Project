@@ -1,0 +1,2 @@
+339.09user 2.04system 5:41.48elapsed 99%CPU (0avgtext+0avgdata 282908maxresident)k
+0inputs+424outputs (0major+788454minor)pagefaults 0swaps

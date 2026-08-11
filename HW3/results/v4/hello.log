@@ -1,0 +1,15 @@
+1657 1:<FETCH> 
+1657 1:<FETCH> ************************************************************
+1657 1:<FETCH> 
+1657 1:<FETCH> Number of instructions: 1638
+1657 1:<FETCH> Number of simulated cycles: 1657
+1657 1:<FETCH> CPI: 1.01
+1657 1:<FETCH> Int Conditional Branches: 342
+1657 1:<FETCH> Jump and Link: 23
+1657 1:<FETCH> Jump Register: 19
+1657 1:<FETCH> Number of fp instructions: 4
+1657 1:<FETCH> Number of loads: 274
+1657 1:<FETCH> Number of syscall emulated loads: 59
+1657 1:<FETCH> Number of stores: 103
+1657 1:<FETCH> Number of syscall emulated stores: 47
+1657 1:<FETCH> 

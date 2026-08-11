@@ -1,0 +1,9 @@
+Summation
+
+Int: sum 5 = 16
+Int: sum 4 = 11
+Int: sum 3 = 7
+Int: sum 2 = 4
+Int: sum 1 = 2
+Executing /home/group1/ashish4/HW3/v3a/Ksim/Bench/testcode/host/host.image
+EXIT called, code: 0

@@ -1,0 +1,15 @@
+92622 1:<FETCH> 
+92622 1:<FETCH> ************************************************************
+92622 1:<FETCH> 
+92622 1:<FETCH> Number of instructions: 80652
+92622 1:<FETCH> Number of simulated cycles: 92622
+92622 1:<FETCH> CPI: 1.15
+92622 1:<FETCH> Int Conditional Branches: 17002
+92622 1:<FETCH> Jump and Link: 1025
+92622 1:<FETCH> Jump Register: 1211
+92622 1:<FETCH> Number of fp instructions: 252
+92622 1:<FETCH> Number of loads: 14537
+92622 1:<FETCH> Number of syscall emulated loads: 2079
+92622 1:<FETCH> Number of stores: 6976
+92622 1:<FETCH> Number of syscall emulated stores: 65
+92622 1:<FETCH> 

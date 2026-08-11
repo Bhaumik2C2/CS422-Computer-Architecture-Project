@@ -1,0 +1,15 @@
+2612 1:<FETCH> 
+2612 1:<FETCH> ************************************************************
+2612 1:<FETCH> 
+2612 1:<FETCH> Number of instructions: 2293
+2612 1:<FETCH> Number of simulated cycles: 2612
+2612 1:<FETCH> CPI: 1.14
+2612 1:<FETCH> Int Conditional Branches: 466
+2612 1:<FETCH> Jump and Link: 29
+2612 1:<FETCH> Jump Register: 27
+2612 1:<FETCH> Number of fp instructions: 4
+2612 1:<FETCH> Number of loads: 329
+2612 1:<FETCH> Number of syscall emulated loads: 86
+2612 1:<FETCH> Number of stores: 133
+2612 1:<FETCH> Number of syscall emulated stores: 73
+2612 1:<FETCH> 

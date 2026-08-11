@@ -1,0 +1,15 @@
+3772 1:<FETCH> 
+3772 1:<FETCH> ************************************************************
+3772 1:<FETCH> 
+3772 1:<FETCH> Number of instructions: 2293
+3772 1:<FETCH> Number of simulated cycles: 3772
+3772 1:<FETCH> CPI: 1.65
+3772 1:<FETCH> Int Conditional Branches: 466
+3772 1:<FETCH> Jump and Link: 29
+3772 1:<FETCH> Jump Register: 27
+3772 1:<FETCH> Number of fp instructions: 4
+3772 1:<FETCH> Number of loads: 329
+3772 1:<FETCH> Number of syscall emulated loads: 70
+3772 1:<FETCH> Number of stores: 133
+3772 1:<FETCH> Number of syscall emulated stores: 57
+3772 1:<FETCH> 

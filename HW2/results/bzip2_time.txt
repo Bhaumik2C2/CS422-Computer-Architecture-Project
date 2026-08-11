@@ -1,0 +1,2 @@
+502.14user 0.45system 8:23.69elapsed 99%CPU (0avgtext+0avgdata 895448maxresident)k
+0inputs+16outputs (5major+111905minor)pagefaults 0swaps

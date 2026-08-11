@@ -1,0 +1,15 @@
+3171 1:<FETCH> 
+3171 1:<FETCH> ************************************************************
+3171 1:<FETCH> 
+3171 1:<FETCH> Number of instructions: 1996
+3171 1:<FETCH> Number of simulated cycles: 3171
+3171 1:<FETCH> CPI: 1.59
+3171 1:<FETCH> Int Conditional Branches: 411
+3171 1:<FETCH> Jump and Link: 31
+3171 1:<FETCH> Jump Register: 29
+3171 1:<FETCH> Number of fp instructions: 4
+3171 1:<FETCH> Number of loads: 319
+3171 1:<FETCH> Number of syscall emulated loads: 56
+3171 1:<FETCH> Number of stores: 130
+3171 1:<FETCH> Number of syscall emulated stores: 45
+3171 1:<FETCH> 

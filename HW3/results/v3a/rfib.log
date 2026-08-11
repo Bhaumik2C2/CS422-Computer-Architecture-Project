@@ -1,0 +1,15 @@
+30104 1:<FETCH> 
+30104 1:<FETCH> ************************************************************
+30104 1:<FETCH> 
+30104 1:<FETCH> Number of instructions: 25541
+30104 1:<FETCH> Number of simulated cycles: 30104
+30104 1:<FETCH> CPI: 1.18
+30104 1:<FETCH> Int Conditional Branches: 2442
+30104 1:<FETCH> Jump and Link: 1297
+30104 1:<FETCH> Jump Register: 1306
+30104 1:<FETCH> Number of fp instructions: 56
+30104 1:<FETCH> Number of loads: 3613
+30104 1:<FETCH> Number of syscall emulated loads: 99
+30104 1:<FETCH> Number of stores: 4326
+30104 1:<FETCH> Number of syscall emulated stores: 61
+30104 1:<FETCH> 

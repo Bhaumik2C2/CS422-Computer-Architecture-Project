@@ -1,0 +1,15 @@
+2122 1:<FETCH> 
+2122 1:<FETCH> ************************************************************
+2122 1:<FETCH> 
+2122 1:<FETCH> Number of instructions: 1865
+2122 1:<FETCH> Number of simulated cycles: 2122
+2122 1:<FETCH> CPI: 1.14
+2122 1:<FETCH> Int Conditional Branches: 354
+2122 1:<FETCH> Jump and Link: 29
+2122 1:<FETCH> Jump Register: 28
+2122 1:<FETCH> Number of fp instructions: 4
+2122 1:<FETCH> Number of loads: 324
+2122 1:<FETCH> Number of syscall emulated loads: 68
+2122 1:<FETCH> Number of stores: 168
+2122 1:<FETCH> Number of syscall emulated stores: 65
+2122 1:<FETCH> 

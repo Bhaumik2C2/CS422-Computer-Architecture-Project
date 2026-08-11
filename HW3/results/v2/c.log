@@ -1,0 +1,15 @@
+3007 1:<FETCH> 
+3007 1:<FETCH> ************************************************************
+3007 1:<FETCH> 
+3007 1:<FETCH> Number of instructions: 1825
+3007 1:<FETCH> Number of simulated cycles: 3007
+3007 1:<FETCH> CPI: 1.65
+3007 1:<FETCH> Int Conditional Branches: 372
+3007 1:<FETCH> Jump and Link: 26
+3007 1:<FETCH> Jump Register: 24
+3007 1:<FETCH> Number of fp instructions: 4
+3007 1:<FETCH> Number of loads: 282
+3007 1:<FETCH> Number of syscall emulated loads: 54
+3007 1:<FETCH> Number of stores: 109
+3007 1:<FETCH> Number of syscall emulated stores: 49
+3007 1:<FETCH> 

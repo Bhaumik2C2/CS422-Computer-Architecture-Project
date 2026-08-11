@@ -1,0 +1,15 @@
+39337 1:<FETCH> 
+39337 1:<FETCH> ************************************************************
+39337 1:<FETCH> 
+39337 1:<FETCH> Number of instructions: 25541
+39337 1:<FETCH> Number of simulated cycles: 39337
+39337 1:<FETCH> CPI: 1.54
+39337 1:<FETCH> Int Conditional Branches: 2442
+39337 1:<FETCH> Jump and Link: 1297
+39337 1:<FETCH> Jump Register: 1306
+39337 1:<FETCH> Number of fp instructions: 56
+39337 1:<FETCH> Number of loads: 3613
+39337 1:<FETCH> Number of syscall emulated loads: 83
+39337 1:<FETCH> Number of stores: 4326
+39337 1:<FETCH> Number of syscall emulated stores: 45
+39337 1:<FETCH> 

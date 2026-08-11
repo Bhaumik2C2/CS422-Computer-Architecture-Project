@@ -1,0 +1,15 @@
+53032 1:<FETCH> 
+53032 1:<FETCH> ************************************************************
+53032 1:<FETCH> 
+53032 1:<FETCH> Number of instructions: 44779
+53032 1:<FETCH> Number of simulated cycles: 53032
+53032 1:<FETCH> CPI: 1.18
+53032 1:<FETCH> Int Conditional Branches: 3747
+53032 1:<FETCH> Jump and Link: 2513
+53032 1:<FETCH> Jump Register: 2522
+53032 1:<FETCH> Number of fp instructions: 56
+53032 1:<FETCH> Number of loads: 6022
+53032 1:<FETCH> Number of syscall emulated loads: 97
+53032 1:<FETCH> Number of stores: 7939
+53032 1:<FETCH> Number of syscall emulated stores: 59
+53032 1:<FETCH> 

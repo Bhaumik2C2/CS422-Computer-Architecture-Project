@@ -1,0 +1,15 @@
+11467 1:<FETCH> 
+11467 1:<FETCH> ************************************************************
+11467 1:<FETCH> 
+11467 1:<FETCH> Number of instructions: 7454
+11467 1:<FETCH> Number of simulated cycles: 11467
+11467 1:<FETCH> CPI: 1.54
+11467 1:<FETCH> Int Conditional Branches: 1327
+11467 1:<FETCH> Jump and Link: 105
+11467 1:<FETCH> Jump Register: 114
+11467 1:<FETCH> Number of fp instructions: 56
+11467 1:<FETCH> Number of loads: 1205
+11467 1:<FETCH> Number of syscall emulated loads: 83
+11467 1:<FETCH> Number of stores: 714
+11467 1:<FETCH> Number of syscall emulated stores: 45
+11467 1:<FETCH> 

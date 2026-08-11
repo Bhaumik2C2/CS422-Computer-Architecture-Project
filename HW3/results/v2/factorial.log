@@ -1,0 +1,15 @@
+3934 1:<FETCH> 
+3934 1:<FETCH> ************************************************************
+3934 1:<FETCH> 
+3934 1:<FETCH> Number of instructions: 2408
+3934 1:<FETCH> Number of simulated cycles: 3934
+3934 1:<FETCH> CPI: 1.63
+3934 1:<FETCH> Int Conditional Branches: 466
+3934 1:<FETCH> Jump and Link: 38
+3934 1:<FETCH> Jump Register: 36
+3934 1:<FETCH> Number of fp instructions: 4
+3934 1:<FETCH> Number of loads: 349
+3934 1:<FETCH> Number of syscall emulated loads: 68
+3934 1:<FETCH> Number of stores: 163
+3934 1:<FETCH> Number of syscall emulated stores: 55
+3934 1:<FETCH> 

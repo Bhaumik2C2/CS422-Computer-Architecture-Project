@@ -1,0 +1,15 @@
+36402 1:<FETCH> 
+36402 1:<FETCH> ************************************************************
+36402 1:<FETCH> 
+36402 1:<FETCH> Number of instructions: 25541
+36402 1:<FETCH> Number of simulated cycles: 36402
+36402 1:<FETCH> CPI: 1.43
+36402 1:<FETCH> Int Conditional Branches: 2442
+36402 1:<FETCH> Jump and Link: 1297
+36402 1:<FETCH> Jump Register: 1306
+36402 1:<FETCH> Number of fp instructions: 56
+36402 1:<FETCH> Number of loads: 3613
+36402 1:<FETCH> Number of syscall emulated loads: 83
+36402 1:<FETCH> Number of stores: 4326
+36402 1:<FETCH> Number of syscall emulated stores: 45
+36402 1:<FETCH> 
